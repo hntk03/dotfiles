@@ -33,6 +33,8 @@ eval "$(mise activate zsh)"
 # fzf
 source <(fzf --zsh)
 
+bindkey -e
+
 # tmux
 if [[ -z "$TMUX" ]]; then
   tmux attach-session -t main || tmux new-session -s main
