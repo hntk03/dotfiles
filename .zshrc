@@ -22,7 +22,6 @@ alias gb='git branch'
 alias npm='echo use pnpm'
 if [[ "$OSTYPE" == linux* ]]; then
   alias ls='ls --color=auto'
-  alias suspend='systemctl suspend'
 else
   alias ls='ls -G'
 fi
